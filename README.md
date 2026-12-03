@@ -40,15 +40,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/zhan-gupta-hillery-detector-sensor-flat-averaging/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24405809-flat-averages-refute-zhan-gupta-hillery-section-5-conjecture-2-2024-p-10-11/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/zhan-gupta-hillery-detector-sensor-flat-averaging/zhan-gupta-hillery-detector-sensor-flat-averaging/zh/) · [Read in English](https://papers.trureturing.org/zhan-gupta-hillery-detector-sensor-flat-averaging/zhan-gupta-hillery-detector-sensor-flat-averaging/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24405809-flat-averages-refute-zhan-gupta-hillery-section-5-conjecture-2-2024-p-10-11/zhan-gupta-hillery-detector-sensor-flat-averaging/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24405809-flat-averages-refute-zhan-gupta-hillery-section-5-conjecture-2-2024-p-10-11/zhan-gupta-hillery-detector-sensor-flat-averaging/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/zhan-gupta-hillery-detector-sensor-flat-averaging/zhan-gupta-hillery-detector-sensor-flat-averaging/slides/) ([sources](books/zhan-gupta-hillery-detector-sensor-flat-averaging/slides/)) · [Videos](https://papers.trureturing.org/zhan-gupta-hillery-detector-sensor-flat-averaging/zhan-gupta-hillery-detector-sensor-flat-averaging/films/) ([sources](books/zhan-gupta-hillery-detector-sensor-flat-averaging/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24405809-flat-averages-refute-zhan-gupta-hillery-section-5-conjecture-2-2024-p-10-11/zhan-gupta-hillery-detector-sensor-flat-averaging/slides/) ([sources](books/zhan-gupta-hillery-detector-sensor-flat-averaging/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24405809-flat-averages-refute-zhan-gupta-hillery-section-5-conjecture-2-2024-p-10-11/zhan-gupta-hillery-detector-sensor-flat-averaging/films/) ([sources](books/zhan-gupta-hillery-detector-sensor-flat-averaging/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/zhan-gupta-hillery-detector-sensor-flat-averaging/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24405809-flat-averages-refute-zhan-gupta-hillery-section-5-conjecture-2-2024-p-10-11/mathesis-materials.json).
 
 ## Book and formalization
 
